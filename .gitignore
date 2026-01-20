@@ -1,0 +1,39 @@
+# Built application files
+*.apk
+*.ap_*
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+build/
+.gradle/
+.idea/
+local.properties
+
+# Gradle files
+gradle-wrapper.jar
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Archive files
+*.zip
+*.rar
+*.tar.gz
+
+# Submodules or independent repositories
+web-admin/
+web-preview/

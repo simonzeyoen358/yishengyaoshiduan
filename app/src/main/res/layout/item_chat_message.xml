@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="8dp">
+
+    <!-- 接收消息布局 -->
+    <LinearLayout
+        android:id="@+id/ll_receive_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:orientation="horizontal"
+        android:padding="4dp"
+        android:layout_marginEnd="80dp">
+
+        <!-- 接收者头像 -->
+        <ImageView
+            android:id="@+id/iv_receive_avatar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@android:drawable/ic_menu_gallery"
+            android:scaleType="centerCrop"
+            android:background="@drawable/shape_rounded_avatar"
+            android:layout_marginEnd="8dp" />
+
+        <!-- 接收消息气泡 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_receive_message"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/shape_chat_bubble_receive"
+                android:text="这是一条接收的消息"
+                android:textColor="@color/text_main"
+                android:textSize="14sp"
+                android:padding="10dp"
+                android:maxWidth="200dp" />
+
+            <!-- 接收消息时间 -->
+            <TextView
+                android:id="@+id/tv_receive_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="12:00"
+                android:textColor="@color/text_hint"
+                android:textSize="10sp"
+                android:layout_marginTop="2dp"
+                android:layout_marginStart="8dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- 发送消息布局 -->
+    <LinearLayout
+        android:id="@+id/ll_send_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:orientation="horizontal"
+        android:padding="4dp"
+        android:layout_marginStart="80dp">
+
+        <!-- 发送消息气泡 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="end">
+
+            <TextView
+                android:id="@+id/tv_send_message"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/shape_chat_bubble_send"
+                android:text="这是一条发送的消息"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:padding="10dp"
+                android:maxWidth="200dp" />
+
+            <!-- 发送消息时间 -->
+            <TextView
+                android:id="@+id/tv_send_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="12:01"
+                android:textColor="@color/text_hint"
+                android:textSize="10sp"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="8dp" />
+
+        </LinearLayout>
+
+        <!-- 发送者头像 -->
+        <ImageView
+            android:id="@+id/iv_send_avatar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@android:drawable/ic_menu_gallery"
+            android:scaleType="centerCrop"
+            android:background="@drawable/shape_rounded_avatar"
+            android:layout_marginStart="8dp" />
+
+    </LinearLayout>
+
+</RelativeLayout>

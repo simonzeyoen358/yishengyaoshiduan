@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 高风险 -->
+    <item android:state_pressed="false" android:state_selected="true" android:state_activated="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#FF4444" />
+            <corners android:radius="8dp" />
+            <stroke android:width="1dp" android:color="#DD2222" />
+        </shape>
+    </item>
+    
+    <!-- 中风险 -->
+    <item android:state_pressed="false" android:state_selected="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFAA33" />
+            <corners android:radius="8dp" />
+            <stroke android:width="1dp" android:color="#DD8811" />
+        </shape>
+    </item>
+    
+    <!-- 低风险 -->
+    <item android:state_pressed="false" android:state_activated="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#AAFF66" />
+            <corners android:radius="8dp" />
+            <stroke android:width="1dp" android:color="#88DD44" />
+        </shape>
+    </item>
+    
+    <!-- 默认状态 -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#CCCCCC" />
+            <corners android:radius="8dp" />
+            <stroke android:width="1dp" android:color="#AAAAAA" />
+        </shape>
+    </item>
+</selector>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_doctor"
+    app:startDestination="@id/doctorHomeFragment">
+
+    <fragment
+        android:id="@+id/doctorHomeFragment"
+        android:name="com.medical.pharmacy.ui.doctor.DoctorHomeFragment"
+        android:label="医生端首页" />
+
+    <fragment
+        android:id="@+id/prescriptionReviewFragment"
+        android:name="com.medical.pharmacy.ui.prescription.PrescriptionReviewFragment"
+        android:label="处方审核" />
+
+    <fragment
+        android:id="@+id/prescriptionListFragment"
+        android:name="com.medical.pharmacy.ui.prescription.PrescriptionListFragment"
+        android:label="处方管理" />
+
+    <fragment
+        android:id="@+id/patientListFragment"
+        android:name="com.medical.pharmacy.ui.patient.PatientListFragment"
+        android:label="患者管理" />
+
+    <action
+        android:id="@+id/action_doctorHome_to_prescriptionReview"
+        app:destination="@id/prescriptionReviewFragment" />
+
+    <action
+        android:id="@+id/action_doctorHome_to_highRiskCases"
+        app:destination="@id/prescriptionListFragment" />
+
+    <action
+        android:id="@+id/action_doctorHome_to_electronicSignature"
+        app:destination="@id/prescriptionReviewFragment" />
+
+    <action
+        android:id="@+id/action_doctorHome_to_patientManagement"
+        app:destination="@id/patientListFragment" />
+
+</navigation>

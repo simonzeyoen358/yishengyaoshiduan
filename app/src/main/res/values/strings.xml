@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- String resources -->
+    <string name="app_name">Medical Pharmacy</string>
+    <string name="search">搜索</string>
+    <string name="reset">重置</string>
+    <string name="add">添加</string>
+    <string name="no_data">暂无数据</string>
+    <string name="prescription_review_doctor">处方审核</string>
+    <string name="high_risk_case">高风险病例</string>
+    <string name="prescription_confirm">处方确认</string>
+    <string name="patient_title">患者管理</string>
+    
+    <!-- Navigation strings -->
+    <string name="nav_home">首页</string>
+    <string name="nav_prescription">处方</string>
+    <string name="nav_patient">Patient</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_profile">Profile</string>
+</resources>

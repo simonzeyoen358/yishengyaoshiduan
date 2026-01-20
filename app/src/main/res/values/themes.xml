@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 基础主题 -->
+    <style name="Theme.MedicalPharmacy" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- 主色调 -->
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        
+        <!-- 辅助色 -->
+        <item name="colorSecondary">@color/brand_secondary</item>
+        <item name="colorSecondaryDark">@color/colorSecondaryDark</item>
+        <item name="colorSecondaryVariant">@color/colorSecondaryVariant</item>
+        
+        <!-- 表面和背景 -->
+        <item name="colorSurface">@color/surface_color</item>
+        <item name="colorBackground">@color/background_color</item>
+        <item name="colorError">@color/error</item>
+        
+        <!-- 文字颜色 -->
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="colorOnBackground">@color/colorOnBackground</item>
+        <item name="colorOnError">@color/colorOnError</item>
+        
+        <!-- 状态栏 -->
+        <item name="android:statusBarColor">@color/brand_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        <!-- 导航栏 -->
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        
+        <!-- 窗口背景 -->
+        <item name="android:windowBackground">@drawable/bg_gradient_background</item>
+        
+        <!-- 文字样式 -->
+        <item name="android:textColorPrimary">@color/text_main</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+        
+        <!-- 分割线 -->
+        <item name="android:divider">@color/divider</item>
+        <item name="android:dividerHeight">1dp</item>
+    </style>
+    
+    <!-- 无操作栏主题变体 -->
+    <style name="Theme.MedicalPharmacy.NoActionBar" parent="Theme.MedicalPharmacy">
+        <!-- 继承基础主题的所有属性，无需额外设置 -->
+    </style>
+    
+    <!-- 按钮样式 -->
+    <style name="Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/button_background</item>
+        <item name="strokeColor">@color/button_border</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="android:textColor">@color/button_primary</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    
+    <!-- 次要按钮样式 -->
+    <style name="Button.Secondary" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/button_secondary</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="android:textColor">@color/button_secondary</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    
+    <!-- 输入框样式 -->
+    <style name="EditText.Primary" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/input_focus</item>
+        <item name="hintTextColor">@color/text_secondary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+    </style>
+    
+    <!-- 卡片样式 -->
+    <style name="Card.Primary" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/card_background</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+    
+    <!-- 底部导航样式 -->
+    <style name="BottomNavigation.Primary" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="itemIconTint">@color/bottom_nav_color</item>
+        <item name="itemTextColor">@color/bottom_nav_color</item>
+        <item name="backgroundTint">@color/white</item>
+    </style>
+    
+    <!-- 提示框样式 -->
+    <style name="Toast.Primary" parent="Widget.MaterialComponents.Snackbar">
+        <item name="backgroundTint">@color/toast_background</item>
+        <item name="android:textColor">@color/toast_text</item>
+    </style>
+</resources>
+

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_pharmacist"
+    app:startDestination="@id/pharmacistHomeFragment">
+
+    <fragment
+        android:id="@+id/pharmacistHomeFragment"
+        android:name="com.medical.pharmacy.ui.pharmacist.PharmacistHomeFragment"
+        android:label="药师端首页" />
+
+    <fragment
+        android:id="@+id/workOrderListFragment"
+        android:name="com.medical.pharmacy.ui.workorder.WorkOrderListFragment"
+        android:label="工作单管理" />
+
+    <fragment
+        android:id="@+id/prescriptionListFragment"
+        android:name="com.medical.pharmacy.ui.prescription.PrescriptionListFragment"
+        android:label="处方管理" />
+
+    <fragment
+        android:id="@+id/chatListFragment"
+        android:name="com.medical.pharmacy.ui.chat.ChatListFragment"
+        android:label="患者沟通" />
+
+    <fragment
+        android:id="@+id/patientListFragment"
+        android:name="com.medical.pharmacy.ui.patient.PatientListFragment"
+        android:label="患者管理" />
+
+    <action
+        android:id="@+id/action_pharmacistHome_to_workOrders"
+        app:destination="@id/workOrderListFragment" />
+
+    <action
+        android:id="@+id/action_pharmacistHome_to_prescriptionIssuance"
+        app:destination="@id/prescriptionListFragment" />
+
+    <action
+        android:id="@+id/action_pharmacistHome_to_patientCommunication"
+        app:destination="@id/chatListFragment" />
+
+    <action
+        android:id="@+id/action_pharmacistHome_to_medicationFollowup"
+        app:destination="@id/patientListFragment" />
+
+    <action
+        android:id="@+id/action_pharmacistHome_to_highRiskCases"
+        app:destination="@id/prescriptionListFragment" />
+
+</navigation>

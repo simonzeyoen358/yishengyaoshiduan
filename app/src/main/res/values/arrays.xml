@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Array resources -->
+    <string-array name="prescription_types">
+        <item>全部处方</item>
+        <item>西药处方</item>
+        <item>中药处方</item>
+        <item>成药处方</item>
+        <item>外用药处方</item>
+    </string-array>
+</resources>
